@@ -180,3 +180,7 @@ Please use Vanish as part of a broader security strategy.
 ## License
 
 Vanish is open-source software. See the [LICENSE](LICENSE) file for more details.
+
+---
+
+References: [Showcase](https://vanish.codeforlife.dev/) · [Notes (EN)](https://codeforlife.dev/vanish-zero-knowledge-burn-on-read-secret-sharing/) · [Notes (KO)](https://codeforlife.dev/vanish-%ec%8a%ac%eb%9e%99-%ed%86%a0%ed%81%b0-%ea%b3%b5%ec%9c%a0-%eb%8c%80%ec%b2%b4-%eb%8b%a8%eb%b0%9c%ec%84%b1-%ec%98%81%ec%a7%80%ec%8b%9d-%ec%8b%9c%ed%81%ac%eb%a6%bf-%ec%a0%84%eb%8b%ac/) · [codeforlife.dev](https://codeforlife.dev/)
